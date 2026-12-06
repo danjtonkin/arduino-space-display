@@ -1,0 +1,58 @@
+# ------------------------------------------------------------
+# Secrets: never commit these
+# ------------------------------------------------------------
+secrets.h
+arduino_secrets.h
+*.pem
+*.key
+*.crt
+.env
+.env.*
+
+# ------------------------------------------------------------
+# Arduino IDE 2 / arduino-cli build output
+# ------------------------------------------------------------
+build/
+*.bin
+*.elf
+*.hex
+*.map
+*.eep
+*.partitions.bin
+*.merged.bin
+
+# Arduino IDE 2 debugger files it generates
+debug.cfg
+debug_custom.json
+*.svd
+
+# ------------------------------------------------------------
+# Editors / IDEs
+# ------------------------------------------------------------
+.theia/
+.vscode/
+.idea/
+*.code-workspace
+*.swp
+*.swo
+*~
+
+# PlatformIO (in case the sketch is ever moved over)
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# ------------------------------------------------------------
+# OS files
+# ------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ------------------------------------------------------------
+# Porthole: source images and intermediate files for tools/
+# ------------------------------------------------------------
+tools/src/
+tools/raw/
+tools/preview/
+*.bgr
